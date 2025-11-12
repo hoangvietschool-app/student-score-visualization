@@ -31,6 +31,7 @@ const express = require("express");
 const path = require("path");
 const app = express();
 
+// Serve React build
 app.use(express.static(path.join(__dirname, "../frontend/build")));
 
 app.get("*", (req, res) => {
