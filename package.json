@@ -1,0 +1,13 @@
+{
+  "name": "student-score-visualization",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "cd backend && yarn install && cd ../frontend && yarn install",
+    "build": "cd frontend && yarn build",
+    "start": "node backend/server.js",
+    "postinstall": "yarn install:all"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

@@ -1,13 +1,21 @@
 {
-  "name": "student-score-visualization",
+  "name": "backend",
   "version": "1.0.0",
-  "private": true,
+  "description": "",
+  "main": "index.js",
   "scripts": {
-    "install:all": "cd backend && yarn install && cd ../frontend && yarn install",
-    "build": "cd frontend && yarn build",
-    "start": "node backend/server.js",
-    "postinstall": "yarn install:all"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
   },
-  "dependencies": {},
-  "devDependencies": {}
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "sqlite3": "^5.1.7",
+    "xlsx": "^0.18.5"
+  }
 }
